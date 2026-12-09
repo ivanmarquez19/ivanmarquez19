@@ -30,6 +30,7 @@
 | 🧩 **Catálogo de componentes JavaFX** | Proyecto en grupo: app que muestra y documenta componentes como TableView, TextArea, HBox, WebView o ColorPicker. | Java · JavaFX |
 | 🐕 **App de paseos con arnés Bluetooth** | Diseño de base de datos para una app de paseos con perros: arnés con batería, alertas de escape, rutas, quedadas y mensajería. Cliente móvil + panel de administración. | Modelo E-R · SQL |
 | 🌑 **Tienda online Eclipse 2026** | Tienda temática del eclipse total de agosto de 2026: catálogo, páginas legales y personalización del tema. | Shopify · Liquid · HTML/CSS |
+| 🎵 **FlowRoom** | Web gratuita de juegos diarios de música urbana: artista del día, álbum por posición, colaboraciones, más o menos popular y top 10, con rachas, contenido y páginas legales. Publicada con dominio propio: [flowroom.online](https://flowroom.online). | HTML · CSS · JavaScript · GitHub Pages |
 
 ---
 
@@ -38,4 +39,4 @@
 - 💼 LinkedIn: [tu-perfil](https://www.linkedin.com/in/TU-USUARIO)
 - ✉️ Email: ivanmarquezs00@gmail.com
 
-![Estadísticas](https://github-readme-stats.vercel.app/api?username=TU-USUARIO&show_icons=true&theme=tokyonight)
+![Estadísticas](https://github-readme-stats.vercel.app/api?username=ivanmarquez19&show_icons=true&theme=tokyonight)
