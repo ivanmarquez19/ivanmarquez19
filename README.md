@@ -2,7 +2,7 @@
 
 💻 Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)** en el IES Donoso Cortés (Don Benito, Badajoz)
 🎯 Busco incorporarme a un equipo de **soporte técnico, sistemas o desarrollo de software**
-🛒 Gestiono tiendas online en Shopify y llevo un canal de YouTube de curiosidades
+🛒 Gestiono tiendas online en Shopify.
 
 ---
 
